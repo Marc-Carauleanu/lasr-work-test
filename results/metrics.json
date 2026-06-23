@@ -1,0 +1,26 @@
+{
+  "within_template_permutation_control": {
+    "accuracy_mean": 0.9218,
+    "accuracy_sd": 0.0064,
+    "auroc_mean": 0.9212,
+    "auroc_sd": 0.0096
+  },
+  "naive_random_split": {
+    "accuracy_mean": 0.9173,
+    "accuracy_sd": 0.0065,
+    "auroc_mean": 0.9366,
+    "auroc_sd": 0.0067
+  },
+  "random_split_without_template_fingerprint": {
+    "accuracy_mean": 0.5992,
+    "accuracy_sd": 0.0147,
+    "auroc_mean": 0.6356,
+    "auroc_sd": 0.0142
+  },
+  "held_out_templates": {
+    "accuracy_mean": 0.5933,
+    "accuracy_sd": 0.0134,
+    "auroc_mean": 0.632,
+    "auroc_sd": 0.015
+  }
+}

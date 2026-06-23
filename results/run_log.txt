@@ -1,0 +1,7 @@
+                                condition  accuracy_mean  accuracy_sd  auroc_mean  auroc_sd
+      within_template_permutation_control          0.922        0.006       0.921     0.010
+                       naive_random_split          0.917        0.006       0.937     0.007
+random_split_without_template_fingerprint          0.599        0.015       0.636     0.014
+                       held_out_templates          0.593        0.013       0.632     0.015
+
+Decision: primary claim NOT SUPPORTED (held-out-template gate failed).
